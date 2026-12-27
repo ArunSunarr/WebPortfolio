@@ -1,0 +1,126 @@
+*{box-sizing:border-box}
+:root{--bg:#0b0c0f;--panel:#121419;--text:#f4f4f5;--muted:#a1a1aa;--line:#292c33;--blue:#8db7e8;--max:1180px}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{margin:0;background:var(--bg);color:var(--text);font-family:"DM Sans",sans-serif;line-height:1.65}
+a{color:inherit;text-decoration:none}
+.header{height:82px;max-width:var(--max);width:calc(100% - 64px);margin:auto;display:flex;align-items:center;justify-content:space-between;border-bottom:1px solid var(--line);position:relative;z-index:5}
+.brand{font:800 13px "Manrope",sans-serif;letter-spacing:2px;display:flex;align-items:center;gap:11px}
+.brand-icon{display:grid;place-items:center;width:34px;height:34px;border:1px solid #50545d;border-radius:50%;font-size:15px;letter-spacing:-1px;color:var(--blue)}
+.nav{display:flex;align-items:center;gap:36px;font-size:13px;color:#c5c6ca}
+.nav a:hover,.plain-link:hover{color:var(--blue)}
+.nav-cta{border:1px solid #41454e;padding:10px 16px;border-radius:3px;color:var(--text)}
+.nav-cta span,.button span{margin-left:12px;color:var(--blue)}
+.menu-toggle{display:none;background:none;border:0;padding:8px}
+.menu-toggle span{display:block;width:23px;height:1px;background:white;margin:6px}
+.wrap{max-width:var(--max);width:calc(100% - 64px);margin-inline:auto}
+.hero{min-height:690px;display:grid;grid-template-columns:1.05fr .95fr;align-items:center;gap:50px;position:relative;padding-top:55px;padding-bottom:105px}
+.eyebrow,.kicker,.hero-meta,.photo-label,.photo-index,.scroll-hint,.card small,.project small,.note,.edit-note{font-size:10px;letter-spacing:1.7px;color:var(--muted);font-weight:600}
+.eyebrow{display:flex;align-items:center;gap:10px;color:#b8bac1}
+.dot{width:7px;height:7px;border-radius:50%;background:#8bc8a1;box-shadow:0 0 12px #8bc8a177}
+.hello{font-size:17px;color:var(--muted);margin:48px 0 0}
+h1,h2,h3,p{margin-top:0}
+h1{font:800 clamp(68px,8.5vw,112px)/.98 "Manrope",sans-serif;letter-spacing:-7px;margin:8px 0 25px}
+h1 span{color:var(--blue)}
+.hero-text{font-size:17px;color:#b7b8bf;max-width:480px;line-height:1.8}
+.hero-text strong{color:#f2f2f3;font-weight:600}
+.actions{display:flex;align-items:center;gap:28px;margin-top:32px}
+.button{background:#f0f1f3;color:#101115;padding:14px 19px;border-radius:3px;font-size:12px;font-weight:700;transition:transform .2s,background .2s}
+.button:hover{transform:translateY(-3px);background:white}
+.button span{color:#385b81}
+.plain-link{font-size:12px;color:#c6c7cc}
+.hero-meta{display:flex;gap:28px;margin-top:70px;font-size:9px}
+.hero-meta span+span{border-left:1px solid #454851;padding-left:28px}
+.hero-photo{position:relative;max-width:480px;width:100%;justify-self:end;padding:20px 18px 45px 0}
+.photo-card{position:relative;z-index:1;border:1px solid #3a3d44;background:#16181d;padding:10px 10px 0;transform:rotate(1.3deg)}
+.photo-card img{width:100%;height:510px;display:block;object-fit:contain;object-position:center bottom 35%;filter:grayscale(100%) contrast(110%)}
+.photo-label{display:flex;justify-content:space-between;padding:13px 3px;font-size:9px}
+.floating-note{position:absolute;z-index:2;right:-18px;top:72px;background:#e8edf2;color:#151922;padding:17px 22px;font:700 13px/1.4 "Manrope";transform:rotate(4deg);box-shadow:0 12px 35px #0007}
+.floating-note span{color:#557da7;font-size:20px;display:block;margin-bottom:7px}
+.photo-index{position:absolute;bottom:4px;right:5px;font-size:9px}
+.photo-index b{color:var(--blue);margin-left:12px}
+.scroll-hint{position:absolute;bottom:35px;left:0;font-size:9px}
+.section{padding-top:115px;padding-bottom:115px;border-top:1px solid var(--line)}
+.kicker{margin-bottom:42px}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:70px}
+h2{font:700 clamp(38px,5vw,62px)/1.12 "Manrope";letter-spacing:-2.8px;margin-bottom:0}
+h2 em{font-style:normal;color:var(--blue)}
+.about-copy{max-width:510px;color:var(--muted);font-size:14px}
+.about-copy .lead{font-size:19px;line-height:1.6;color:#e7e7e9}
+.about-copy p{margin-bottom:18px}
+.section-heading{display:flex;justify-content:space-between;align-items:end;gap:45px;margin-bottom:42px}
+.section-heading .kicker{margin-bottom:20px}
+.section-intro{max-width:330px;color:var(--muted);font-size:13px;margin:0 0 5px}
+.cards{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}
+.card{background:var(--panel);border:1px solid #24272e;padding:26px 25px 24px;min-height:245px;transition:border-color .2s,transform .2s}
+.card:hover{border-color:#52677e;transform:translateY(-4px)}
+.card-top{display:flex;justify-content:space-between;color:#777c86;font-size:11px}
+.symbol{font-size:25px;color:var(--blue)}
+.card h3{font:700 20px "Manrope";margin:35px 0 10px}
+.card p{color:var(--muted);font-size:13px;min-height:62px}
+.card small,.project small{font-size:9px;color:#8ca9c7}
+.project-list{border-top:1px solid var(--line)}
+.project{display:grid;grid-template-columns:70px 1fr 30px;gap:15px;align-items:start;padding:26px 8px;border-bottom:1px solid var(--line);transition:padding .2s}
+.project:hover{padding-left:17px;padding-right:0}
+.project-no{font-size:11px;color:var(--blue);padding-top:5px}
+.project h3{font:600 19px "Manrope";margin:0 0 6px}
+.project p{font-size:13px;color:var(--muted);margin-bottom:8px}
+.project-arrow{font-size:20px;color:#a9b9cb}
+.note{letter-spacing:.4px;margin-top:17px;font-size:10px}
+.contact{padding-bottom:100px}
+.contact h2{font-size:clamp(50px,7vw,82px)}
+.contact-text{color:var(--muted);margin:22px 0 35px}
+.contact-links{display:flex;gap:35px;max-width:500px;border-top:1px solid var(--line);padding-top:20px}
+.contact-links a{font-size:13px}
+.contact-links span{color:var(--blue);margin-left:8px}
+.edit-note{font-size:9px;letter-spacing:.5px;margin-top:22px}
+.footer{border-top:1px solid var(--line);padding-top:25px;padding-bottom:30px;display:flex;align-items:center;justify-content:space-between;color:var(--muted);font-size:10px;letter-spacing:1px}
+.footer .brand{color:var(--text);font-size:10px}
+.footer>a:last-child{font-size:9px}
+@media(max-width:800px){
+  .header,.wrap{width:calc(100% - 42px)}
+  .hero{grid-template-columns:1fr  .85fr;gap:25px;min-height:620px}
+  .photo-card img{height:410px}
+  h1{font-size:clamp(62px,10vw,85px);letter-spacing:-5px}
+  .hero-meta{flex-direction:column;gap:8px;margin-top:45px}
+  .hero-meta span+span{border:0;padding:0}
+  .section{padding-top:85px;padding-bottom:85px}
+  .about-grid{gap:35px}
+  .section-heading{align-items:start;flex-direction:column;gap:18px}
+}
+@media(max-width:600px){
+  .header{height:70px;width:calc(100% - 36px)}
+  .wrap{width:calc(100% - 36px)}
+  .menu-toggle{display:block;cursor:pointer}
+  .nav{display:none;position:absolute;top:69px;left:-1px;right:-1px;padding:18px;background:#111318;border:1px solid var(--line);flex-direction:column;align-items:stretch;gap:0}
+  .nav.open{display:flex}
+  .nav a{padding:13px 5px;border-bottom:1px solid #252830}
+  .nav .nav-cta{border:0;padding:13px 5px}
+  .hero{display:flex;flex-direction:column;align-items:stretch;gap:38px;padding-top:65px;padding-bottom:75px;min-height:0}
+  .hero-copy{order:1}
+  .hero-photo{order:2;justify-self:auto;max-width:420px;width:88%;margin:0 auto;padding:8px 14px 36px 0}
+  .photo-card img{height:auto;max-height:490px;aspect-ratio:4/5;object-position:center 34%}
+  .floating-note{right:-15px;top:40px;padding:12px 16px;font-size:12px}
+  .hello{margin-top:34px}
+  h1{font-size:clamp(66px,17vw,92px);letter-spacing:-5px}
+  .hero-text{font-size:15px}
+  .actions{gap:18px;flex-wrap:wrap}
+  .hero-meta{margin-top:42px;flex-direction:row;flex-wrap:wrap;gap:12px 20px;font-size:8px}
+  .scroll-hint{display:none}
+  .section{padding-top:75px;padding-bottom:75px}
+  .kicker{margin-bottom:28px}
+  .about-grid{grid-template-columns:1fr;gap:25px}
+  h2{font-size:clamp(39px,11vw,54px)}
+  .about-copy .lead{font-size:17px}
+  .cards{grid-template-columns:1fr}
+  .card{min-height:0;padding:23px}
+  .card h3{margin-top:23px}
+  .card p{min-height:0}
+  .section-heading{margin-bottom:28px}
+  .project{grid-template-columns:34px 1fr 20px;gap:8px;padding:22px 0}
+  .project h3{font-size:17px}
+  .contact h2{font-size:clamp(48px,13vw,68px)}
+  .contact-links{gap:22px;flex-wrap:wrap}
+  .footer{gap:18px;flex-wrap:wrap}
+  .footer>span{order:3;width:100%}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
